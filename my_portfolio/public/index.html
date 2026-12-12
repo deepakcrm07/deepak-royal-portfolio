@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101a2b">
+  <meta name="description" content="Deepak — Computer Science Engineer and full-stack developer building thoughtful digital experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deepak | Software Developer">
+  <meta property="og:description" content="Computer Science Engineer and full-stack developer building thoughtful digital experiences.">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="">
+  <title>Deepak | Software Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="pro.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar" id="top">
+    <div class="topbar-inner">
+      <a class="wordmark" href="#top" aria-label="Back to top"><span class="brand-mark" id="brand-initial">D<span>.</span></span><span class="wordmark-label" id="brand-label">DEEPAK<span class="wordmark-dot">/</span>PORTFOLIO</span></a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation"></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero pro-hero section-shell" data-section="hero" id="hero">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="hero-badges"><span class="role-badge"><span class="status-pulse"></span><span id="hero-role"></span></span><span class="profile-status" id="profile-status" hidden><span id="profile-status-text"></span></span></div>
+          <p class="hero-hello">Hello, I’m</p>
+          <h1 class="hero-name" id="hero-name">Deepak</h1>
+          <p class="hero-headline" id="hero-title"></p>
+          <p class="hero-intro" id="hero-bio"></p>
+          <div class="hero-actions" id="hero-actions">
+            <a class="button button-accent resume-button" id="hero-resume" href="/api/resume" hidden><span class="btn-icon">↓</span><span>Download résumé<small id="hero-resume-meta"></small></span></a>
+            <a class="button button-outline" href="#projects">View my work <span>↘</span></a>
+            <a class="button button-ghost" href="#contact">Get in touch <span>↗</span></a>
+          </div>
+          <div class="hero-social" id="hero-social"></div>
+        </div>
+        <aside class="profile-showcase reveal" aria-label="Profile photos">
+          <figure class="portrait-main" id="portrait"><span class="portrait-initial" id="portrait-initial">D</span><figcaption class="portrait-tag"><strong id="portrait-name"></strong><span id="portrait-tagline"></span></figcaption></figure>
+          <div class="portrait-thumbs" id="portrait-thumbs" role="group" aria-label="Choose a profile photo"></div>
+        </aside>
+      </div>
+      <div class="profile-facts-wrap"><div class="profile-facts" id="profile-facts"></div></div>
+    </section>
+
+    <div class="signal-marquee" aria-label="Skills ticker">
+      <div class="signal-marquee-track" aria-hidden="true" id="marquee-track"></div>
+    </div>
+
+    <section class="section-shell about-section section-pad" data-section="about" id="about">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>01</span><span>THE PERSON BEHIND THE CODE</span></div>
+        <div class="about-grid">
+          <div class="section-heading reveal"><p class="eyebrow-light">A bit about me</p><h2>Curiosity is my<br><em>favorite toolkit.</em></h2></div>
+          <div class="about-copy reveal"><p class="lead-copy" id="about-copy"></p><p id="about-detail"></p><div class="about-meta" id="about-meta"></div></div>
+        </div>
+        <div class="metric-row reveal" id="metrics"></div>
+      </div>
+    </section>
+
+    <section class="section-shell resume-section section-pad" data-section="resume" id="resume">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>02</span><span>RÉSUMÉ / CV</span></div>
+        <div class="resume-grid reveal">
+          <article class="resume-card">
+            <div class="resume-doc" aria-hidden="true"><span class="doc-fold"></span><b>PDF</b><i></i><i></i><i class="short"></i><i></i><i class="short"></i></div>
+            <div class="resume-info">
+              <p class="eyebrow">Résumé / CV</p>
+              <h2 id="resume-title">My résumé</h2>
+              <p class="resume-desc" id="resume-desc"></p>
+              <div class="resume-meta" id="resume-meta"></div>
+              <div class="resume-actions"><a class="button button-accent" id="resume-download" href="/api/resume"><span class="btn-icon">↓</span><span>Download résumé</span></a><a class="button button-outline" id="resume-view" href="/api/resume/view" target="_blank" rel="noopener">View online <span>↗</span></a></div>
+            </div>
+          </article>
+          <div class="resume-snapshot" id="resume-snapshot"></div>
+        </div>
+      </div>
+    </section>
+    <section class="section-shell projects-section section-pad" data-section="projects" id="projects">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>02</span><span>SELECTED WORK</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">Ideas, meet execution</p><h2>Things I’ve <em>built.</em></h2></div><span class="section-aside">A few projects that turn<br>real problems into products.</span></div>
+        <div class="project-grid" id="project-grid"></div>
+      </div>
+    </section>
+    <section class="section-shell experience-section section-pad" data-section="experience" id="experience">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>03</span><span>LEARNING BY DOING</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">The work so far</p><h2>Experience that<br><em>moves me forward.</em></h2></div><p class="section-aside">Every build is a chance to learn<br>something new and make it better.</p></div>
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+    <section class="section-shell skills-section section-pad" data-section="skills" id="skills">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>04</span><span>TOOLS IN MY KIT</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow">Always learning</p><h2>Built on strong<br><em>foundations.</em></h2></div><p class="section-aside">A flexible stack for turning<br>good ideas into useful software.</p></div>
+        <div class="skill-grid" id="skill-grid"></div>
+      </div>
+    </section>
+    <section class="section-shell education-section section-pad" data-section="education" id="education">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>05</span><span>THE LEARNING YEARS</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">Education</p><h2>Learning that<br><em>keeps compounding.</em></h2></div><span class="section-aside">Strong fundamentals.<br>A mindset for what’s next.</span></div>
+        <div class="education-list" id="education-list"></div>
+      </div>
+    </section>
+    <section class="section-shell certifications-section section-pad" data-section="certifications" id="certifications">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>06</span><span>ALWAYS IN PROGRESS</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">Courses & certifications</p><h2>Learning never<br><em>logs out.</em></h2></div><p class="section-aside">A collection of courses, workshops<br>and ideas explored along the way.</p></div>
+        <div class="certificate-grid" id="certificate-grid"></div>
+      </div>
+    </section>
+    <section class="section-shell achievements-section section-pad" data-section="achievements" id="achievements">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>07</span><span>MILESTONES</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">Achievements</p><h2>Small wins.<br><em>Big momentum.</em></h2></div><p class="section-aside">The moments and milestones<br>worth remembering.</p></div>
+        <div class="achievement-grid" id="achievement-grid"></div>
+      </div>
+    </section>
+
+    <section class="section-shell gallery-section section-pad" data-section="gallery" id="gallery">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>08</span><span>COLLECTED MOMENTS</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">A life in frames</p><h2>Moments along<br><em>the way.</em></h2></div><p class="section-aside">A personal gallery of projects,<br>places and memories.</p></div>
+        <div class="gallery-filters reveal" id="gallery-filters" role="tablist" aria-label="Filter photos by category"></div>
+        <div class="gallery-board reveal" id="gallery-board"></div>
+      </div>
+    </section>
+    <section class="section-shell sports-section section-pad" data-section="sports" id="sports">
+      <div class="section-wrap">
+        <div class="section-kicker reveal"><span>09</span><span>SPORT, TEAMWORK & ENERGY</span></div>
+        <div class="section-title-row reveal"><div><p class="eyebrow-light">Beyond the screen</p><h2>Keep moving.<br><em>Keep growing.</em></h2></div><p class="section-aside">Sports, teams and active pursuits<br>that shape how I show up.</p></div>
+        <div class="sports-grid" id="sport-grid"></div>
+      </div>
+    </section>
+    <section class="section-shell interests-section section-pad" data-section="interests" id="interests">
+      <div class="section-wrap interests-wrap">
+        <div class="section-kicker reveal"><span>10</span><span>OFF-SCREEN, STILL CURIOUS</span></div>
+        <div class="interest-copy reveal"><p class="eyebrow-light">A few other things I enjoy</p><h2>Good ideas can<br>come from <em>anywhere.</em></h2><div class="interest-chips" id="interest-list"></div></div>
+        <div class="interest-doodle" aria-hidden="true"><span>♞</span><i>MAKE<br>ROOM FOR<br>CURIOSITY</i><b>✳</b></div>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section section-pad" data-section="contact" id="contact">
+      <div class="section-wrap contact-wrap">
+        <div class="section-kicker reveal"><span>11</span><span>THE NEXT GOOD THING STARTS HERE</span></div>
+        <div class="contact-grid reveal">
+          <div class="contact-intro"><p class="eyebrow">Have an idea?</p><h2>Let’s make<br><em>something matter.</em></h2><p class="contact-lead">I’m always open to thoughtful conversations, interesting projects and opportunities to build.</p><div class="contact-links" id="contact-links"></div></div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3 id="contact-form-title">Send me a message</h3><p class="form-note" id="contact-form-note"></p>
+            <label>Your name<input name="name" autocomplete="name" required maxlength="100" placeholder="Your full name"></label>
+            <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"></label>
+            <label>Message<textarea name="message" rows="5" required minlength="10" maxlength="3000" placeholder="Tell me about your project or opportunity…"></textarea></label>
+            <label class="hp-field" aria-hidden="true">Company<input name="company" tabindex="-1" autocomplete="off"></label>
+            <button class="button button-accent" type="submit"><span>Send message</span> <span>↗</span></button>
+            <p class="form-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <div id="custom-sections"></div>
+  </main>
+  <footer class="site-footer"><div class="footer-inner"><a class="wordmark" href="#top"><span class="brand-mark" id="footer-initial">D<span>.</span></span><span class="wordmark-label" id="footer-label">DEEPAK<span class="wordmark-dot">/</span>PORTFOLIO</span></a><span id="footer-note">Designed with intent. Built with curiosity.</span><div class="footer-actions"><a href="admin.html" class="footer-admin-link" aria-label="Open admin login">ADMIN LOGIN ↗</a><a href="#top" class="back-top">BACK TO TOP ↑</a></div></div></footer>
+  <a class="resume-fab" id="resume-fab" href="/api/resume" hidden aria-label="Download résumé"><span>↓</span> Résumé</a>
+
+  <dialog class="project-dialog" id="project-dialog"><button class="dialog-close" id="dialog-close" aria-label="Close project details">×</button><div id="dialog-content"></div></dialog>
+  <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+    <div class="lightbox-bar"><span class="lightbox-count" id="lightbox-count"></span><div class="lightbox-tools"><button type="button" id="lightbox-play" aria-pressed="false">▶ Slideshow</button><button type="button" id="lightbox-close" aria-label="Close viewer">✕</button></div></div>
+    <div class="lightbox-stage" id="lightbox-stage"><button type="button" class="lb-arrow lb-prev" id="lightbox-prev" aria-label="Previous photo">←</button><figure><img id="lightbox-img" alt=""><figcaption id="lightbox-caption"></figcaption></figure><button type="button" class="lb-arrow lb-next" id="lightbox-next" aria-label="Next photo">→</button></div>
+    <div class="lightbox-thumbs" id="lightbox-thumbs"></div>
+  </dialog>
+</body>
+</html>
